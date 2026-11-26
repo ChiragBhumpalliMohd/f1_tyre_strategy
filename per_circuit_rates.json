@@ -1,0 +1,531 @@
+{
+  "abu_dhabi": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 4
+    },
+    "MEDIUM": {
+      "fresh": 0.0319,
+      "worn": 0.0663,
+      "beyond": 0.1512,
+      "source": "calibrated",
+      "n_stints": 57
+    },
+    "HARD": {
+      "fresh": 0.0393,
+      "worn": 0.0414,
+      "beyond": 0.0652,
+      "source": "calibrated",
+      "n_stints": 75
+    }
+  },
+  "austin": {
+    "SOFT": {
+      "fresh": 0.0464,
+      "worn": 0.0582,
+      "beyond": 0.1052,
+      "source": "calibrated",
+      "n_stints": 20
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.0227,
+      "beyond": 0.1192,
+      "source": "calibrated",
+      "n_stints": 107
+    },
+    "HARD": {
+      "fresh": 0.001,
+      "worn": 0.0179,
+      "beyond": 0.1068,
+      "source": "calibrated",
+      "n_stints": 116
+    }
+  },
+  "baku": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 0
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.0592,
+      "source": "calibrated",
+      "n_stints": 46
+    },
+    "HARD": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.001,
+      "source": "calibrated",
+      "n_stints": 54
+    }
+  },
+  "barcelona": {
+    "SOFT": {
+      "fresh": 0.0518,
+      "worn": 0.0742,
+      "beyond": 0.1448,
+      "source": "calibrated",
+      "n_stints": 96
+    },
+    "MEDIUM": {
+      "fresh": 0.0762,
+      "worn": 0.0762,
+      "beyond": 0.0917,
+      "source": "calibrated",
+      "n_stints": 56
+    },
+    "HARD": {
+      "fresh": 0.0666,
+      "worn": 0.0666,
+      "beyond": 0.094,
+      "source": "calibrated",
+      "n_stints": 36
+    }
+  },
+  "budapest": {
+    "SOFT": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.1804,
+      "source": "calibrated",
+      "n_stints": 9
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.0104,
+      "beyond": 0.0567,
+      "source": "calibrated",
+      "n_stints": 63
+    },
+    "HARD": {
+      "fresh": 0.0594,
+      "worn": 0.0702,
+      "beyond": 0.1213,
+      "source": "calibrated",
+      "n_stints": 78
+    }
+  },
+  "imola": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 2
+    },
+    "MEDIUM": {
+      "fresh": 0.0488,
+      "worn": 0.0743,
+      "beyond": 0.1497,
+      "source": "calibrated",
+      "n_stints": 40
+    },
+    "HARD": {
+      "fresh": 0.0421,
+      "worn": 0.0468,
+      "beyond": 0.0774,
+      "source": "calibrated",
+      "n_stints": 51
+    }
+  },
+  "interlagos": {
+    "SOFT": {
+      "fresh": 0.04,
+      "worn": 0.0626,
+      "beyond": 0.1276,
+      "source": "calibrated",
+      "n_stints": 44
+    },
+    "MEDIUM": {
+      "fresh": 0.0706,
+      "worn": 0.073,
+      "beyond": 0.1132,
+      "source": "calibrated",
+      "n_stints": 45
+    },
+    "HARD": {
+      "fresh": 0.0421,
+      "worn": 0.0539,
+      "beyond": 0.0984,
+      "source": "global_fallback",
+      "n_stints": 2
+    }
+  },
+  "jeddah": {
+    "SOFT": {
+      "fresh": 0.0232,
+      "worn": 0.0232,
+      "beyond": 0.0232,
+      "source": "calibrated",
+      "n_stints": 8
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.001,
+      "source": "calibrated",
+      "n_stints": 49
+    },
+    "HARD": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.0183,
+      "source": "calibrated",
+      "n_stints": 51
+    }
+  },
+  "lusail": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 6
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.001,
+      "source": "calibrated",
+      "n_stints": 86
+    },
+    "HARD": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.0225,
+      "source": "calibrated",
+      "n_stints": 51
+    }
+  },
+  "melbourne": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 0
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.0168,
+      "beyond": 0.1024,
+      "source": "calibrated",
+      "n_stints": 13
+    },
+    "HARD": {
+      "fresh": 0.001,
+      "worn": 0.0114,
+      "beyond": 0.0686,
+      "source": "calibrated",
+      "n_stints": 45
+    }
+  },
+  "mexico": {
+    "SOFT": {
+      "fresh": 0.0567,
+      "worn": 0.068,
+      "beyond": 0.1191,
+      "source": "calibrated",
+      "n_stints": 23
+    },
+    "MEDIUM": {
+      "fresh": 0.0552,
+      "worn": 0.0573,
+      "beyond": 0.0891,
+      "source": "calibrated",
+      "n_stints": 51
+    },
+    "HARD": {
+      "fresh": 0.0284,
+      "worn": 0.0399,
+      "beyond": 0.0771,
+      "source": "calibrated",
+      "n_stints": 37
+    }
+  },
+  "miami": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 2
+    },
+    "MEDIUM": {
+      "fresh": 0.0028,
+      "worn": 0.0081,
+      "beyond": 0.0202,
+      "source": "calibrated",
+      "n_stints": 50
+    },
+    "HARD": {
+      "fresh": 0.0134,
+      "worn": 0.0134,
+      "beyond": 0.0202,
+      "source": "calibrated",
+      "n_stints": 42
+    }
+  },
+  "monaco": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 5
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.001,
+      "source": "calibrated",
+      "n_stints": 39
+    },
+    "HARD": {
+      "fresh": 0.0024,
+      "worn": 0.0024,
+      "beyond": 0.0024,
+      "source": "calibrated",
+      "n_stints": 48
+    }
+  },
+  "montreal": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 1
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.001,
+      "beyond": 0.0412,
+      "source": "calibrated",
+      "n_stints": 49
+    },
+    "HARD": {
+      "fresh": 0.0085,
+      "worn": 0.0279,
+      "beyond": 0.0709,
+      "source": "calibrated",
+      "n_stints": 58
+    }
+  },
+  "monza": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 3
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.0314,
+      "beyond": 0.1289,
+      "source": "calibrated",
+      "n_stints": 56
+    },
+    "HARD": {
+      "fresh": 0.0149,
+      "worn": 0.026,
+      "beyond": 0.0556,
+      "source": "calibrated",
+      "n_stints": 63
+    }
+  },
+  "sakhir": {
+    "SOFT": {
+      "fresh": 0.1046,
+      "worn": 0.1159,
+      "beyond": 0.1908,
+      "source": "calibrated",
+      "n_stints": 72
+    },
+    "MEDIUM": {
+      "fresh": 0.103,
+      "worn": 0.1096,
+      "beyond": 0.1743,
+      "source": "calibrated",
+      "n_stints": 24
+    },
+    "HARD": {
+      "fresh": 0.0736,
+      "worn": 0.0832,
+      "beyond": 0.1392,
+      "source": "calibrated",
+      "n_stints": 79
+    }
+  },
+  "shanghai": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 5
+    },
+    "MEDIUM": {
+      "fresh": 0.0996,
+      "worn": 0.0996,
+      "beyond": 0.11,
+      "source": "calibrated",
+      "n_stints": 38
+    },
+    "HARD": {
+      "fresh": 0.053,
+      "worn": 0.0655,
+      "beyond": 0.1169,
+      "source": "calibrated",
+      "n_stints": 42
+    }
+  },
+  "silverstone": {
+    "SOFT": {
+      "fresh": 0.0028,
+      "worn": 0.0709,
+      "beyond": 0.2086,
+      "source": "calibrated",
+      "n_stints": 30
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.0278,
+      "beyond": 0.1054,
+      "source": "calibrated",
+      "n_stints": 47
+    },
+    "HARD": {
+      "fresh": 0.0298,
+      "worn": 0.0298,
+      "beyond": 0.0418,
+      "source": "calibrated",
+      "n_stints": 12
+    }
+  },
+  "singapore": {
+    "SOFT": {
+      "fresh": 0.001,
+      "worn": 0.0201,
+      "beyond": 0.1467,
+      "source": "calibrated",
+      "n_stints": 20
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.0213,
+      "beyond": 0.1131,
+      "source": "calibrated",
+      "n_stints": 51
+    },
+    "HARD": {
+      "fresh": 0.0199,
+      "worn": 0.0569,
+      "beyond": 0.1408,
+      "source": "calibrated",
+      "n_stints": 44
+    }
+  },
+  "spa": {
+    "SOFT": {
+      "fresh": 0.112,
+      "worn": 0.112,
+      "beyond": 0.1467,
+      "source": "calibrated",
+      "n_stints": 26
+    },
+    "MEDIUM": {
+      "fresh": 0.001,
+      "worn": 0.0201,
+      "beyond": 0.0642,
+      "source": "calibrated",
+      "n_stints": 69
+    },
+    "HARD": {
+      "fresh": 0.0783,
+      "worn": 0.0783,
+      "beyond": 0.0783,
+      "source": "calibrated",
+      "n_stints": 25
+    }
+  },
+  "spielberg": {
+    "SOFT": {
+      "fresh": 0.0706,
+      "worn": 0.0893,
+      "beyond": 0.1622,
+      "source": "global_fallback",
+      "n_stints": 6
+    },
+    "MEDIUM": {
+      "fresh": 0.0623,
+      "worn": 0.0738,
+      "beyond": 0.128,
+      "source": "calibrated",
+      "n_stints": 86
+    },
+    "HARD": {
+      "fresh": 0.0604,
+      "worn": 0.0604,
+      "beyond": 0.0858,
+      "source": "calibrated",
+      "n_stints": 72
+    }
+  },
+  "suzuka": {
+    "SOFT": {
+      "fresh": 0.0995,
+      "worn": 0.1016,
+      "beyond": 0.1556,
+      "source": "calibrated",
+      "n_stints": 12
+    },
+    "MEDIUM": {
+      "fresh": 0.0624,
+      "worn": 0.0634,
+      "beyond": 0.0964,
+      "source": "calibrated",
+      "n_stints": 52
+    },
+    "HARD": {
+      "fresh": 0.0677,
+      "worn": 0.0677,
+      "beyond": 0.0677,
+      "source": "calibrated",
+      "n_stints": 67
+    }
+  },
+  "zandvoort": {
+    "SOFT": {
+      "fresh": 0.001,
+      "worn": 0.0258,
+      "beyond": 0.1198,
+      "source": "calibrated",
+      "n_stints": 46
+    },
+    "MEDIUM": {
+      "fresh": 0.0018,
+      "worn": 0.0276,
+      "beyond": 0.0802,
+      "source": "calibrated",
+      "n_stints": 43
+    },
+    "HARD": {
+      "fresh": 0.0296,
+      "worn": 0.0422,
+      "beyond": 0.082,
+      "source": "calibrated",
+      "n_stints": 38
+    }
+  }
+}

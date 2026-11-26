@@ -1,0 +1,540 @@
+core           INFO 	Loading data for Qatar Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '81', '55', '4', '12', '63', '14', '16', '30', '22', '23', '44', '5', '43', '31', '10', '18', '6', '87', '27']
+core           INFO 	Loading data for Las Vegas Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+core        WARNING 	Driver 63: Lap timing integrity check failed for 2 lap(s)
+core        WARNING 	Driver 44: Lap timing integrity check failed for 1 lap(s)
+core        WARNING 	Driver 55: Lap timing integrity check failed for 1 lap(s)
+core        WARNING 	Driver 16: Lap timing integrity check failed for 2 lap(s)
+core        WARNING 	Driver  1: Lap timing integrity check failed for 1 lap(s)
+core        WARNING 	Driver  4: Lap timing integrity check failed for 1 lap(s)
+core        WARNING 	Driver 81: Lap timing integrity check failed for 1 lap(s)
+core        WARNING 	Driver 30: Lap timing integrity check failed for 2 lap(s)
+core        WARNING 	Driver 77: Lap timing integrity check failed for 2 lap(s)
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core        WARNING 	Driver 63 completed the race distance 00:00.427000 before the recorded end of the session.
+core           INFO 	Finished loading data for 20 drivers: ['63', '44', '55', '16', '1', '4', '81', '27', '22', '11', '14', '20', '24', '43', '18', '30', '31', '77', '23', '10']
+core           INFO 	Loading data for Austrian Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['63', '81', '55', '44', '1', '27', '11', '20', '3', '10', '16', '31', '18', '22', '23', '77', '24', '14', '2', '4']
+core           INFO 	Loading data for Spanish Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core        WARNING 	Driver 1 completed the race distance 00:00.015000 before the recorded end of the session.
+core           INFO 	Finished loading data for 20 drivers: ['1', '4', '44', '63', '16', '55', '81', '11', '10', '31', '27', '14', '24', '18', '3', '77', '20', '23', '22', '2']
+core           INFO 	Loading data for Bahrain Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '11', '55', '16', '63', '4', '44', '81', '14', '18', '24', '20', '3', '22', '23', '27', '31', '10', '77', '2']
+core           INFO 	Loading data for Abu Dhabi Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['4', '55', '16', '44', '63', '1', '10', '27', '14', '81', '23', '22', '24', '18', '61', '20', '30', '77', '43', '11']
+core           INFO 	Loading data for Belgian Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+core        WARNING 	Fixed incorrect tyre stint information for driver '14'
+core        WARNING 	Fixed incorrect tyre stint information for driver '3'
+core        WARNING 	Fixed incorrect tyre stint information for driver '18'
+core        WARNING 	Fixed incorrect tyre stint information for driver '22'
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['44', '81', '16', '1', '4', '55', '11', '14', '31', '3', '18', '23', '10', '20', '77', '22', '2', '27', '24', '63']
+core           INFO 	Loading data for Emilia Romagna Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '4', '16', '81', '55', '44', '63', '11', '18', '22', '27', '20', '3', '31', '24', '10', '2', '77', '14', '23']
+core           INFO 	Loading data for Italian Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['16', '81', '4', '55', '44', '1', '63', '11', '23', '20', '14', '43', '3', '31', '10', '77', '27', '24', '18', '22']
+core           INFO 	Loading data for Las Vegas Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+core        WARNING 	Fixed incorrect tyre stint information for driver '63'
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '63', '12', '16', '55', '6', '27', '44', '31', '87', '14', '22', '10', '30', '43', '23', '5', '18', '4', '81']
+core           INFO 	Loading data for Chinese Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core        WARNING 	Driver 1 completed the race distance 00:08.313000 before the recorded end of the session.
+core           INFO 	Finished loading data for 20 drivers: ['1', '4', '11', '16', '55', '63', '14', '81', '44', '27', '31', '23', '10', '24', '18', '20', '2', '3', '22', '77']
+core           INFO 	Loading data for Canadian Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '4', '63', '44', '81', '14', '18', '3', '10', '31', '27', '20', '77', '22', '24', '55', '23', '11', '16', '2']
+core           INFO 	Loading data for British Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['44', '1', '4', '81', '55', '27', '18', '14', '23', '22', '2', '20', '3', '16', '77', '31', '11', '24', '63', '10']
+core           INFO 	Loading data for Dutch Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['4', '1', '16', '81', '55', '11', '63', '44', '10', '14', '27', '3', '18', '23', '31', '2', '22', '20', '77', '24']
+core           INFO 	Loading data for Singapore Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['4', '1', '81', '63', '16', '44', '55', '14', '27', '11', '43', '22', '31', '18', '24', '77', '10', '3', '20', '23']
+core           INFO 	Loading data for Mexico City Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['55', '4', '16', '44', '63', '1', '20', '81', '27', '10', '18', '43', '31', '77', '24', '30', '11', '14', '23', '22']
+core           INFO 	Loading data for São Paulo Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+core        WARNING 	No lap data for driver 23
+core        WARNING 	Failed to perform lap accuracy check - all laps marked as inaccurate (driver 23)
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '31', '10', '63', '16', '4', '22', '81', '30', '44', '11', '50', '77', '14', '24', '55', '43', '23', '18', '27']
+core           INFO 	Loading data for Bahrain Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '11', '14', '55', '44', '18', '63', '77', '10', '23', '22', '2', '20', '21', '27', '24', '4', '31', '16', '81']
+core           INFO 	Loading data for British Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core           INFO 	Finished loading data for 20 drivers: ['1', '4', '44', '81', '63', '11', '14', '23', '16', '55', '2', '77', '27', '18', '24', '22', '21', '10', '20', '31']
+core           INFO 	Loading data for Italian Grand Prix - Race [v3.6.1]
+req            INFO 	Using cached data for session_info
+req            INFO 	Using cached data for driver_info
+req            INFO 	Using cached data for session_status_data
+req            INFO 	Using cached data for lap_count
+req            INFO 	Using cached data for track_status_data
+req            INFO 	Using cached data for _extended_timing_data
+req            INFO 	Using cached data for timing_app_data
+core           INFO 	Processing timing data...
+req            INFO 	Using cached data for car_data
+req            INFO 	Using cached data for position_data
+req            INFO 	Using cached data for weather_data
+req            INFO 	Using cached data for race_control_messages
+core        WARNING 	Driver 1 completed the race distance 06:25.888000 before the recorded end of the session.
+core        WARNING 	Driver 11 completed the race distance 06:19.824000 before the recorded end of the session.
+core        WARNING 	Driver 55 completed the race distance 06:14.695000 before the recorded end of the session.
+core        WARNING 	Driver 16 completed the race distance 06:14.511000 before the recorded end of the session.
+core        WARNING 	Driver 63 completed the race distance 06:07.860000 before the recorded end of the session.
+core        WARNING 	Driver 44 completed the race distance 05:48.209000 before the recorded end of the session.
+core        WARNING 	Driver 23 completed the race distance 05:40.782000 before the recorded end of the session.
+core        WARNING 	Driver 4 completed the race distance 05:40.439000 before the recorded end of the session.
+core        WARNING 	Driver 14 completed the race distance 05:39.594000 before the recorded end of the session.
+core           INFO 	Finished loading data for 20 drivers: ['1', '11', '55', '16', '63', '44', '23', '4', '14', '77', '40', '81', '2', '24', '10', '18', '27', '20', '31', '22']
+================================================================================
+CALIBRATING THREE-ZONE DEGRADATION MODEL FROM FASTF1 DATA
+================================================================================
+  ✅ Qatar 2025: processed
+  ✅ Qatar 2024: processed
+  ✅ Austria: processed
+  ✅ Barcelona: processed
+  ✅ Bahrain: processed
+  ✅ Abu Dhabi: processed
+  ✅ Spa: processed
+  ✅ Imola: processed
+  ✅ Monza: processed
+  ✅ Las Vegas: processed
+  ✅ China: processed
+  ✅ Montreal: processed
+  ✅ Silverstone: processed
+  ✅ Zandvoort: processed
+  ✅ Singapore: processed
+  ✅ Mexico: processed
+  ✅ Interlagos: processed
+  ✅ Bahrain 2023: processed
+  ✅ Silverstone 2023: processed
+  ✅ Spa 2023: processed
+
+================================================================================
+TOTAL STINTS ANALYSED: 924
+================================================================================
+
+================================================================================
+1. DEGRADATION BY COMPOUND (fuel-corrected, s/lap)
+================================================================================
+
+  SOFT:
+    Stints analysed: 136
+    Deg slope:  mean=0.0771  median=0.0839  std=0.0950
+    Early slope: mean=0.0541  median=0.0619
+    Late slope:  mean=0.1060  median=0.1009
+    Cliff ratio (late/early): mean=1.40  median=1.01
+    Avg stint length: 13.7 laps
+
+  MEDIUM:
+    Stints analysed: 344
+    Deg slope:  mean=0.0464  median=0.0547  std=0.1068
+    Early slope: mean=-0.0006  median=0.0208
+    Late slope:  mean=0.0955  median=0.0746
+    Cliff ratio (late/early): mean=2.97  median=1.04
+    Avg stint length: 17.7 laps
+
+  HARD:
+    Stints analysed: 367
+    Deg slope:  mean=0.0440  median=0.0492  std=0.0613
+    Early slope: mean=0.0318  median=0.0421
+    Late slope:  mean=0.0644  median=0.0656
+    Cliff ratio (late/early): mean=1.86  median=0.87
+    Avg stint length: 24.3 laps
+
+================================================================================
+2. COMPOUND DEGRADATION RATIOS
+================================================================================
+  Hard baseline:  0.0492 s/lap
+  Medium:         0.0547 s/lap  (1.11x hard)
+  Soft:           0.0839 s/lap  (1.70x hard)
+
+  → These ratios can replace our assumed beyond_multipliers (currently S:3.0, M:1.5, H:1.0)
+
+================================================================================
+3. DEGRADATION BY CIRCUIT AND COMPOUND
+================================================================================
+
+  Abu Dhabi:
+    SOFT    : n= 1  deg=+0.1485 s/lap  early=+0.1365  late=+0.1385  stint=23L
+    MEDIUM  : n=15  deg=+0.1202 s/lap  early=+0.1409  late=+0.1490  stint=15L
+    HARD    : n=20  deg=+0.0397 s/lap  early=+0.0426  late=+0.0482  stint=29L
+
+  Austria:
+    MEDIUM  : n=34  deg=+0.1030 s/lap  early=+0.0748  late=+0.0940  stint=18L
+    HARD    : n=27  deg=+0.0778 s/lap  early=+0.0760  late=+0.0570  stint=25L
+
+  Bahrain:
+    SOFT    : n=25  deg=+0.1051 s/lap  early=+0.0939  late=+0.0458  stint=12L
+    HARD    : n=37  deg=+0.0787 s/lap  early=+0.0716  late=+0.0846  stint=20L
+
+  Bahrain 2023:
+    SOFT    : n=30  deg=+0.1241 s/lap  early=+0.1115  late=+0.1534  stint=12L
+    MEDIUM  : n= 1  deg=+0.2754 s/lap  early=+0.3116  late=+0.7381  stint=8L
+    HARD    : n=29  deg=+0.0705 s/lap  early=+0.0703  late=+0.0860  stint=17L
+
+  Barcelona:
+    SOFT    : n=30  deg=+0.0756 s/lap  early=+0.0843  late=+0.0980  stint=15L
+    MEDIUM  : n=19  deg=+0.0714 s/lap  early=+0.0935  late=+0.0722  stint=21L
+    HARD    : n=13  deg=+0.0628 s/lap  early=+0.0767  late=+0.0718  stint=26L
+
+  China:
+    SOFT    : n= 5  deg=+0.1328 s/lap  early=+0.1272  late=+0.0887  stint=10L
+    MEDIUM  : n=22  deg=+0.1327 s/lap  early=+0.1056  late=+0.1641  stint=11L
+    HARD    : n=22  deg=+0.0843 s/lap  early=+0.1290  late=+0.1052  stint=19L
+
+  Imola:
+    SOFT    : n= 2  deg=-0.1916 s/lap  early=-0.2450  late=-0.1289  stint=6L
+    MEDIUM  : n=20  deg=+0.0791 s/lap  early=+0.0671  late=+0.0908  stint=21L
+    HARD    : n=19  deg=+0.0529 s/lap  early=+0.0560  late=+0.0653  stint=36L
+
+  Interlagos:
+
+  Las Vegas:
+    MEDIUM  : n=12  deg=-0.0146 s/lap  early=-0.0440  late=+0.0135  stint=18L
+    HARD    : n=16  deg=-0.0085 s/lap  early=-0.0319  late=+0.0338  stint=28L
+
+  Mexico:
+    MEDIUM  : n=18  deg=+0.0718 s/lap  early=+0.0656  late=+0.0728  stint=23L
+    HARD    : n=17  deg=+0.0308 s/lap  early=+0.0103  late=+0.0591  stint=37L
+
+  Montreal:
+    MEDIUM  : n=13  deg=-0.1795 s/lap  early=-0.2529  late=-0.0633  stint=18L
+    HARD    : n= 5  deg=-0.1998 s/lap  early=-0.4431  late=-0.2669  stint=17L
+
+  Monza:
+    MEDIUM  : n=18  deg=+0.0043 s/lap  early=-0.0948  late=+0.2075  stint=13L
+    HARD    : n=29  deg=+0.0245 s/lap  early=-0.0046  late=+0.0069  stint=23L
+
+  Qatar 2024:
+    MEDIUM  : n=17  deg=+0.1275 s/lap  early=-0.1687  late=+0.5082  stint=10L
+    HARD    : n=34  deg=+0.0243 s/lap  early=-0.0573  late=+0.1612  stint=19L
+
+  Qatar 2025:
+    SOFT    : n= 2  deg=-0.1084 s/lap  early=-0.1058  late=-0.1064  stint=14L
+    MEDIUM  : n=32  deg=-0.0639 s/lap  early=-0.0772  late=-0.0518  stint=16L
+    HARD    : n=14  deg=-0.0292 s/lap  early=-0.0264  late=-0.0062  stint=19L
+
+  Silverstone:
+    SOFT    : n=12  deg=+0.0943 s/lap  early=-0.0719  late=+0.2495  stint=13L
+    MEDIUM  : n=21  deg=+0.0483 s/lap  early=-0.0678  late=+0.0959  stint=20L
+    HARD    : n= 3  deg=+0.0315 s/lap  early=-0.0448  late=+0.1890  stint=13L
+
+  Silverstone 2023:
+    SOFT    : n=15  deg=+0.0149 s/lap  early=+0.0392  late=+0.0689  stint=17L
+    MEDIUM  : n=15  deg=+0.0032 s/lap  early=-0.0014  late=+0.0325  stint=26L
+    HARD    : n= 8  deg=+0.0647 s/lap  early=+0.0820  late=+0.0518  stint=16L
+
+  Singapore:
+    SOFT    : n= 5  deg=+0.0034 s/lap  early=-0.0901  late=+0.0795  stint=17L
+    MEDIUM  : n=17  deg=+0.0517 s/lap  early=+0.0052  late=+0.0947  stint=28L
+    HARD    : n=15  deg=+0.0530 s/lap  early=+0.0197  late=+0.1088  stint=32L
+
+  Spa:
+    SOFT    : n= 3  deg=-0.0139 s/lap  early=-0.1090  late=+0.1471  stint=19L
+    MEDIUM  : n=26  deg=+0.0497 s/lap  early=-0.0285  late=+0.0458  stint=12L
+    HARD    : n=21  deg=+0.0328 s/lap  early=+0.0906  late=-0.0214  stint=16L
+
+  Spa 2023:
+    MEDIUM  : n=24  deg=+0.0633 s/lap  early=+0.0261  late=+0.0966  stint=16L
+    HARD    : n=18  deg=+0.0653 s/lap  early=+0.0322  late=+0.1287  stint=26L
+
+  Zandvoort:
+    SOFT    : n= 6  deg=+0.0531 s/lap  early=+0.0208  late=+0.1242  stint=17L
+    MEDIUM  : n=20  deg=+0.0391 s/lap  early=+0.0273  late=+0.0454  stint=24L
+    HARD    : n=20  deg=+0.0414 s/lap  early=+0.0431  late=+0.0372  stint=39L
+
+================================================================================
+4. ZONE VALIDATION: Does late-stint deg exceed early-stint deg?
+================================================================================
+
+  SOFT (stints ≥ 10 laps, n=108):
+    Early zone deg: 0.0637 s/lap
+    Late zone deg:  0.1225 s/lap
+    Ratio (late/early): 1.92x
+    → VALIDATES the three-zone model (late deg should be > early deg)
+
+  MEDIUM (stints ≥ 10 laps, n=278):
+    Early zone deg: 0.0259 s/lap
+    Late zone deg:  0.0742 s/lap
+    Ratio (late/early): 2.86x
+    → VALIDATES the three-zone model (late deg should be > early deg)
+
+  HARD (stints ≥ 10 laps, n=353):
+    Early zone deg: 0.0355 s/lap
+    Late zone deg:  0.0669 s/lap
+    Ratio (late/early): 1.88x
+    → VALIDATES the three-zone model (late deg should be > early deg)
+
+================================================================================
+5. BEYOND-CLIFF EVIDENCE: Short vs Long stint degradation
+================================================================================
+
+  SOFT:
+    Short (<15L):  n=87  deg=0.0737 s/lap
+    Medium (15-24): n=45  deg=0.0915 s/lap
+    Long (≥25L):   n= 4  deg=-0.0128 s/lap
+
+  MEDIUM:
+    Short (<15L):  n=123  deg=0.0411 s/lap
+    Medium (15-24): n=165  deg=0.0526 s/lap
+    Long (≥25L):   n=56  deg=0.0396 s/lap
+
+  HARD:
+    Short (<15L):  n=54  deg=0.0486 s/lap
+    Medium (15-24): n=146  deg=0.0396 s/lap
+    Long (≥25L):   n=167  deg=0.0464 s/lap
+
+================================================================================
+6. RECOMMENDED THREE-ZONE MODEL PARAMETERS
+================================================================================
+
+  SOFT:
+    Empirical early-stint rate: 0.0706 s/lap
+    Empirical late-stint rate:  0.1081 s/lap
+    Empirical overall rate:     0.0839 s/lap
+    Suggested fresh_rate:  0.0706
+    Suggested worn_rate:   0.0893
+    Suggested beyond_rate: 0.1622  (1.5x late rate, extrapolated)
+
+  MEDIUM:
+    Empirical early-stint rate: 0.0287 s/lap
+    Empirical late-stint rate:  0.0753 s/lap
+    Empirical overall rate:     0.0584 s/lap
+    Suggested fresh_rate:  0.0287
+    Suggested worn_rate:   0.0520
+    Suggested beyond_rate: 0.1130  (1.5x late rate, extrapolated)
+
+  HARD:
+    Empirical early-stint rate: 0.0421 s/lap
+    Empirical late-stint rate:  0.0656 s/lap
+    Empirical overall rate:     0.0496 s/lap
+    Suggested fresh_rate:  0.0421
+    Suggested worn_rate:   0.0539
+    Suggested beyond_rate: 0.0984  (1.5x late rate, extrapolated)
+
+================================================================================
+CALIBRATION COMPLETE — Use these values to update f1_server.py
+================================================================================
+
+Raw data saved to calibration_results.csv (924 rows)
