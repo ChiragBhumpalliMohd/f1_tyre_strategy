@@ -4,8 +4,6 @@ A full stack system that predicts Formula 1 tyre degradation and pit strategy fr
 
 Built as my final year project for a BSc in Computer Science at the University of East London (grade: 90%).
 
-![Dashboard screenshot](docs/screenshot.png)
-
 ## What it does
 
 * Pulls race telemetry for every Grand Prix from 2018 to 2025 using FastF1
@@ -33,8 +31,9 @@ FastF1 telemetry  >  feature engineering  >  XGBoost classifier + degradation mo
 
 ## Results
 
-* [Add your 5 fold cross validated accuracy here, shown at /api/model/status]
-* [Add one sentence on how the recommendations compared with real race strategies]
+* **65.5% cross validated accuracy** (5 fold, standard deviation 9.3%) predicting 1 stop vs 2 stop strategies on 2,392 driver race samples, against a 52% baseline from always predicting the most common class
+* Classes are well balanced (1,244 one stop vs 1,148 two stop), so the accuracy is not inflated by class imbalance
+* The most important features were average stint length, pit loss ratio and race length
 
 ## Tech stack
 
