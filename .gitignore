@@ -1,0 +1,19 @@
+# Race files: easy to download or rebuild, so git ignores them.
+# The fitted numbers in data/params are small and worth saving.
+/data/raw/*
+/data/processed/*
+!.gitkeep
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Frontend
+node_modules/
+/frontend/dist/
+
+# Private or local files
+.env
+.DS_Store

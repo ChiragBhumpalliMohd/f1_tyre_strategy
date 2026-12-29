@@ -1,0 +1,13 @@
+{
+  "drv": ["AAA", "AAA", "AAA", "AAA", "AAA", "BBB", "BBB", "BBB", "BBB", "BBB"],
+  "lap": [1, 2, 3, 4, 5, 1, 2, 3, 4, 5],
+  "time": [95.5, 91.0, 93.0, 110.0, 90.0, 96.0, 91.5, 91.7, 91.9, "None"],
+  "compound": ["SOFT", "SOFT", "SOFT", "HARD", "HARD", "MEDIUM", "MEDIUM", "MEDIUM", "MEDIUM", "MEDIUM"],
+  "life": [1, 2, 3, 1, 2, "None", "None", 6, 7, 8],
+  "stint": [1, 1, 1, 2, 2, 1, 1, 1, 1, 1],
+  "pin": ["None", "None", 378.5, "None", "None", "None", "None", "None", "None", "None"],
+  "pout": ["None", "None", "None", 401.5, "None", "None", "None", "None", "None", "None"],
+  "status": ["12", "1", "1", "1", "1", "12", "1", "1", "1", "126"],
+  "sesT": [195.5, 286.5, 379.5, 489.5, 579.5, 196.0, 287.5, 379.2, 471.1, 621.1],
+  "vst": [310.0, 310.0, 310.0, 310.0, 310.0, 310.0, 310.0, 310.0, 310.0, 310.0]
+}
