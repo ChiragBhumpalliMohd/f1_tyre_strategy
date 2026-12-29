@@ -1,0 +1,17 @@
+{
+  "race": "United States Grand Prix",
+  "date": "25 October 2026",
+  "total_laps": 56,
+  "raw_file": "data/raw/2026_united_states.json",
+  "source_url": "https://raw.githubusercontent.com/TracingInsights/2026/6edf4592eb5447176980b074fdf59691adeb2d93/United%20States%20Grand%20Prix/Race/session_laptimes.json",
+  "penalties_served_s": {
+    "RUS": 5,
+    "BEA": 10
+  },
+  "checks": {
+    "drivers": 22,
+    "rows": 1165,
+    "winner": "ANT",
+    "winner_time_s": 5716.65
+  }
+}
